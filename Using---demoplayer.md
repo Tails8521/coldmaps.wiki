@@ -2,7 +2,8 @@
 Since coldmaps 0.2.2, there is a command line option `--demoplayer` you can launch coldmaps with.  
 In this mode, there will be no graphical interface but instead a text-based interface you can interact with directly by typing commands in.
 
-```coldmaps.exe --demoplayer
+```
+coldmaps.exe --demoplayer
 load test_files/auto-20200902-140618-koth_bagel_fall_rc1.dem
 {"result":{"server":"TF2Maps.net | Frankfurt","nick":"SourceTV Demo","map":"koth_bagel_fall_rc1","duration":1012.19995,"ticks":67480,"frames":16857,"is_corrupted":false},"error":null}
 ```
