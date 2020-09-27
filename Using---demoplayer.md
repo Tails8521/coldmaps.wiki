@@ -30,7 +30,7 @@ TODO: describe format
 ## frametotick
 Returns an array, indexed by frame number, containing the ingame tick they correspond to, if the frame spans over several ticks, it will be the last one in the frame
 ## ticktoframe
-Return an array, indexed by tick number, containing the ingame frame they correspond to (or the first frame after, you'll see a lot of 0s at the start of this array since the demos are never recorded since tick 0)
+Return an array, indexed by tick number, containing the ingame frame they correspond to
 ## frame \<frame number>
 Returns the content of that particular demo frame  
 Format: 
